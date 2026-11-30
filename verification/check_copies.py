@@ -28,7 +28,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 COPIES = {
     "SECURITY.md": "973a9630e16e0e5f91efa9ebb870ed3bfb51cd4a2e53693c94e68e321187785d",
-    ".github/ISSUE_TEMPLATE/error-report.yml": "804c65aaf92d2032cd63d9bd36cc5bd4cbaf7edf97de74faf8bdb76f03a04c96",
+    ".github/ISSUE_TEMPLATE/error-report.yml": "a2ea5cb043c2784103437f1a7a4bb54911313af48d08b7a20987102bc9410dd3",
     ".github/workflows/empty-issue.yml": "8a5ce275946c4e9258d2775be2cccd0ee39d8c54bf16baf97885a1aef4d3b072",
     ".github/checked-intake/verify.js": "640a886749427c3a92ddde825ad93b9f616541b14c47ca1f49a3adcf3cb1ab8c",
     ".github/workflows/checked-intake.yml": "66a93337e8a56c3ab35a4045764fe54350b165ba97c0139ce5d9ed6b9f669a5d",
