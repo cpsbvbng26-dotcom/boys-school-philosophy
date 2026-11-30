@@ -150,7 +150,8 @@ Claude は著者ではありません。
 2026-12-01 から、その issue は突き合わせの受付で確かめます。
 受付の道具とワークフロー（`.github/checked-intake/verify.js`、`.github/workflows/checked-intake.yml`）は、運営者のほかのリポジトリと一字一句同じ写しです。
 issue で届いた個人の情報の扱いと、開示・訂正・利用の停止・消去の求め方は、運営者の[免責事項](https://github.com/cpsbvbng26-dotcom/cpsbvbng26-dotcom/blob/main/DISCLAIMER.md)の「情報の扱い」の節にあります。
-題と本文を言語モデルに渡すときの扱いは、同じ免責事項の「issue の中身と言語モデル」の節にあります。
+2026-11-30 から、issue の題と本文は、どの言語モデルにも渡しません。
+その扱いは、同じ免責事項の「issue の中身と言語モデル」の節にあります。
 
 `SECURITY.md` も、運営者のほかのリポジトリと一字一句同じ写しです。
 その中の「免責事項」は、上の免責事項のことです。
