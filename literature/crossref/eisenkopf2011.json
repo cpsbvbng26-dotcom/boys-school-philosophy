@@ -36,6 +36,9 @@
    ]
   ]
  },
- "abstract": "<jats:p>We study the effects of random assignment to coeducational and single-sex classes on the academic performance of female high school students. Our estimation results show that single-sex schooling improves the performance of female students in mathematics. This positive effect increases if the single-sex class is taught by a male teacher. An accompanying survey reveals that single-sex schooling also strengthens female students’ self-confidence and renders the self-assessment of their mathematics skills more level-headed. Single-sex schooling thus has profound implications for human capital formation and the mind-set of female students.</jats:p>",
- "URL": "https://doi.org/10.2139/ssrn.1938858"
+ "URL": "https://doi.org/10.2139/ssrn.1938858",
+ "abstract_sha256": "36fe6048884bf82ef883fd423aa0055680089c6fb4453962d6fa9622918439b1",
+ "abstract_excerpts": [
+  "single-sex schooling improves the performance of female students in mathematics"
+ ]
 }

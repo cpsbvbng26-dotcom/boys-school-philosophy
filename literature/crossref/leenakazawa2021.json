@@ -26,6 +26,11 @@
    ]
   ]
  },
- "abstract": "<jats:p>In this study, we investigate the effects of graduating from a single-sex high school on future labor market outcomes through the use of a randomized natural experiment. South Korean students are randomly assigned, by lottery, to single-sex or coeducational schools in their school districts. Using a large set of individual-level panel data, we find that graduating from single-sex schools significantly decreases females’ future earnings after graduation. In contrast, single-sex education positively affects males’ future earnings, although the estimates are noisy. We explore potential mechanisms behind these asymmetric treatment effects, including career choice and postgraduation network effects. We do not find significant effects on other outcomes.</jats:p>",
- "URL": "https://doi.org/10.2139/ssrn.3776875"
+ "URL": "https://doi.org/10.2139/ssrn.3776875",
+ "abstract_sha256": "74a2a3ed57fb25b7c68f0a3aaeb936023669dc62da3d48852d17e6a5dfa4add9",
+ "abstract_excerpts": [
+  "postgraduation network effects",
+  "graduating from single-sex schools significantly decreases females' future earnings after graduation",
+  "single-sex education positively affects males' future earnings, although the estimates are noisy"
+ ]
 }

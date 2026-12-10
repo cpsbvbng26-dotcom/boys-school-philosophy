@@ -82,6 +82,7 @@ Crossref の記録の要旨で読んだものが 12 件、OpenAlex の要旨で�
 要旨からの引用は 37 か所です。
 `verification/check_sources.py` が、引用の一つずつを保存した要旨と照らしています。
 保存した記録は `literature/` にあります。
+2026-12-10 から、記録には要旨の全文を置きません。要旨は、その著者と出版者のものだからです。置くのは、稿が引いた文と、要旨の SHA-256 だけです。`check_sources.py --online` が、要旨を取り寄せ直して、ハッシュと引いた文を照らします。
 `literature/sources.json` が、文献ごとの読み方と使い道を持っています。
 
 日本語の研究の記録も、OpenAlex で見つかりました。
@@ -104,7 +105,7 @@ Crossref の記録の要旨で読んだものが 12 件、OpenAlex の要旨で�
 | `paper/boys-school-philosophy.pdf` | 組んだ PDF |
 | `paper/ja.lua` | 日本語の行を、日本語の TeX の包みを使わずに折り返すための小さな関数 |
 | `build.sh` | PDF を組む台本 |
-| `literature/` | 文献の記録と要旨、読み方 |
+| `literature/` | 文献の記録、稿が引いた要旨の文と要旨の SHA-256、読み方 |
 | `verification/` | 検査 |
 | `CLAUDE.md` | このリポジトリの決めごと |
 
@@ -134,7 +135,7 @@ node .github/checked-intake/verify.js --check
 ```
 
 どの検査も `--break` を付けると、壊した形を一つずつ作って、落ちることを確かめます。
-壊して確かめる型は、四つの検査で合わせて 65 通りです。
+壊して確かめる型は、四つの検査で合わせて 68 通りです。
 この数は `check_paper.py` が、四つの検査を `--break` で走らせて数え直しています。
 
 ## 言語モデルの利用

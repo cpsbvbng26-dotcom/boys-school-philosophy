@@ -56,6 +56,7 @@ The paper cites 17 items. Every bibliographic record was checked with the Crossr
 Of the items, 12 were read as the abstract in their Crossref record, 4 as the abstract in OpenAlex, and 1 as a record only. No full text was read.
 The paper has 37 quotations from abstracts, and `verification/check_sources.py` compares each with the stored abstract.
 The stored records are in `literature/`; `literature/sources.json` gives each item's read mode and use.
+Since 2026-12-10 the records keep no full abstract, because an abstract belongs to its authors and publishers. They keep only the sentences the paper quotes and the SHA-256 of each abstract; `check_sources.py --online` fetches the abstracts again and checks the hashes and the quotations.
 
 Records of Japanese-language studies were found in OpenAlex. None could be read as an abstract or in full, and none had a Crossref record, so none is cited. The paper makes no empirical claim about Japan.
 
@@ -73,7 +74,7 @@ The school is not named in the paper or in this repository, and no sentence desc
 | `paper/boys-school-philosophy.pdf` | the built PDF |
 | `paper/ja.lua` | a small function that breaks Japanese lines without a Japanese TeX package |
 | `build.sh` | the build script |
-| `literature/` | the records and abstracts of the cited items, and how each was read |
+| `literature/` | the records of the cited items, the sentences the paper quotes from their abstracts with the SHA-256 of each abstract, and how each was read |
 | `verification/` | the checks |
 | `CLAUDE.md` | the rules of this repository |
 
@@ -99,7 +100,7 @@ node .github/checked-intake/verify.js --check
 ```
 
 With `--break`, each check builds broken variants one by one and confirms that each fails.
-There are 65 break cases across the four checks; `check_paper.py` recounts them by running every check with `--break`.
+There are 68 break cases across the four checks; `check_paper.py` recounts them by running every check with `--break`.
 
 ## Use of a language model
 
