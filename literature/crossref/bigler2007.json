@@ -34,6 +34,10 @@
    ]
   ]
  },
- "abstract": "<jats:p>Social stereotyping and prejudice are intriguing phenomena from the standpoint of theory and, in addition, constitute pressing societal problems. Because stereotyping and prejudice emerge in early childhood, developmental research on causal mechanisms is critical for understanding and controlling stereotyping and prejudice. Such work forms the basis of a new theoretical model, developmental intergroup theory (DIT), which addresses the causal ingredients of stereotyping and prejudice. The work suggests that biases may be largely under environmental control and thus might be shaped via educational, social, and legal policies.</jats:p>",
- "URL": "https://doi.org/10.1111/j.1467-8721.2007.00496.x"
+ "URL": "https://doi.org/10.1111/j.1467-8721.2007.00496.x",
+ "abstract_sha256": "30f528af5eb736c50cf008ac1537b3ad9ceb9024fe33b06442cc196c78953e06",
+ "abstract_excerpts": [
+  "addresses the causal ingredients of stereotyping and prejudice",
+  "biases may be largely under environmental control and thus might be shaped via educational, social, and legal policies"
+ ]
 }

@@ -63,6 +63,9 @@
    ]
   ]
  },
- "abstract": "<jats:p>Single-sex schooling lacks scientific support and may exaggerate sexism and gender stereotyping.</jats:p>",
- "URL": "https://doi.org/10.1126/science.1205031"
+ "URL": "https://doi.org/10.1126/science.1205031",
+ "abstract_sha256": "622c4d95031f43ceeefcb8733f7d823c30a6909c0faf83df6d025f364dd4fdc3",
+ "abstract_excerpts": [
+  "Single-sex schooling lacks scientific support and may exaggerate sexism and gender stereotyping"
+ ]
 }
