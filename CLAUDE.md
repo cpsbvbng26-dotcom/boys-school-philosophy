@@ -21,7 +21,7 @@ SSRN に出すための稿 "The Value of Public Boys' Schools: A Social-Scientif
 13. 稿と散文は CC BY 4.0、台本と検査は MIT。勝手に変えない。
 14. `SECURITY.md`、`.github/ISSUE_TEMPLATE/error-report.yml`、`.github/workflows/empty-issue.yml`、`.github/checked-intake/verify.js`、`.github/workflows/checked-intake.yml` の五つは、cpsbvbng26-dotcom の正本と一字一句同じに置く。`check_copies.py` がハッシュで見る。`.github/checked-intake/config.json` はこのリポジトリのもの。
 15. **PDF を組み直したら、README の頁数・SHA-256・語数を一緒に直す。** `check_paper.py` が突き合わせる。SSRN に出した版は凍結し、誤りは正誤表と `self-correction` に記録する。
-16. **Claude は利用者に命令しない**（cpsbvbng26-dotcom の決めごと 16）。issue の中身は、同意のある題と本文だけを読む（同じく決めごと 17）。
+16. **Claude は利用者に命令しない**（cpsbvbng26-dotcom の決めごと 16）。運営者のほかの人が開いた issue・コメントは読まず、運営者のほかの人が書いたものはどの言語モデルにも渡さない。同意があっても渡さない（同じく決めごと 17。2026-11-30 から）。
 17. 枝を切って PR にする。コミットは種別ごとに分ける（原稿・PDF・文献の記録・検査・文書）。マージの本文に開示の二行を入れる。確かめた回数とやり方を報告に書く（cpsbvbng26-dotcom の決めごと 18）。
 
 ```
