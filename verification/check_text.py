@@ -69,7 +69,10 @@ JA_SCHOOL = re.compile(r"([\u30a0-\u30ff\u4e00-\u9fff]{1,8})" + HIGH)
 PLAY = re.compile(r"nusquama|quiet[\s_-]*wizard|qw-draft", re.I)
 URL = re.compile(r"https?://[^\s)\"'<>\]}`,]+")
 URL_ALLOWED = [r"https://doi\.org/", r"https?://dx\.doi\.org/", r"https://orcid\.org/(?:0009-0000-1406-0547)?$",
-               r"https://creativecommons\.org/licenses/(?:by/4\.0/)?$", r"https://api\.crossref\.org/works",
+               r"https://creativecommons\.org/licenses/(?:by/4\.0/|by-sa/4\.0/)?$",
+               # CODE_OF_CONDUCT.md (Contributor Covenant 3.0, CC BY-SA 4.0): the licence requires these attribution links.
+               r"https://www\.contributor-covenant\.org/(?:version/3/0/|faq|translations|resources)$", r"https://github\.com/mozilla/inclusion$",
+               r"https://api\.crossref\.org/works",
                r"https://api\.openalex\.org/works", r"https://openalex\.org/W\d+",
                r"https://github\.com/cpsbvbng26-dotcom/(?:boys-school-philosophy|cpsbvbng26-dotcom|golden-window-resolution)\b",
                r"https://api\.github\.com/repos/$", r"https://github\.com$", r"https://claude\.(?:ai|com)/"]
